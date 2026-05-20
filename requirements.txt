@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+sounddevice
+scipy
+openai-whisper
+pyttsx3
+regex
+torch
+jupyter
+notebook
